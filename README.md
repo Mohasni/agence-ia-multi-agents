@@ -60,6 +60,7 @@ Points clés (détails dans [docs/architecture.md](docs/architecture.md)) :
 | [`monitoring/`](monitoring/) | Audit de la consommation de tokens par agent et par modèle, surveillance quotidienne avec seuil d'alerte |
 | [`automatisation/`](automatisation/) | Veille nocturne planifiée, injection de règles dans tous les agents |
 | [`docs/`](docs/) | Architecture détaillée, leçons apprises, version 2 |
+| [`bureau-virtuel/`](bureau-virtuel/) | Le bureau de l'agence en Spring Boot + React : les agents bougent sur les vrais échanges, et on leur parle par un chat (captures et extraits de code) |
 
 > Le code a été nettoyé pour la publication : chemins personnels remplacés, aucun secret, aucune donnée client.
 
@@ -75,6 +76,10 @@ Points clés (détails dans [docs/architecture.md](docs/architecture.md)) :
 **Mesure de la consommation.** Un script d'audit lit les bases SQLite des 27 profils et sort, pour chaque agent et chaque modèle, le nombre d'appels, les tokens, la part servie par le cache et le coût. Un second script surveille la dépense quotidienne et alerte au-delà d'un seuil.
 
 **Infrastructure GitOps.** Migration de 24 profils d'agents vers un dépôt versionné, sans interruption, avec un `.gitignore` strict qui exclut secrets, bases et journaux.
+
+**Bureau virtuel.** Une interface Spring Boot + React qui dessine l'agence en pixel art et la relie à la vraie : chaque fichier déposé dans une `Inbox` fait bouger son expéditeur, et un chat fait suivre mes messages par la hiérarchie (Agent Zéro → manager → agent) jusqu'à la vraie réponse. Voir [bureau-virtuel/](bureau-virtuel/).
+
+![Le bureau virtuel](bureau-virtuel/captures/fichier-en-chemin.png)
 
 ## Ce que j'en ai appris
 
