@@ -2,7 +2,7 @@
 
 > Une agence de développement web et de cybersécurité simulée par **28 agents IA autonomes**, organisés en 9 pôles métier et déployés sur un serveur cloud ARM. Projet personnel, été 2026.
 
-**English summary.** A personal R&D project: I designed, deployed and operated a 28-agent AI "web agency" (research, design, development, security, deployment, legal) on an Oracle Cloud ARM server, with GitOps-versioned agent configurations, file-based inter-agent messaging, a deterministic news-monitoring pipeline with tests, and token-usage auditing. I then measured its real behaviour and used those findings to design a simpler v2.
+**English summary.** A personal R&D project: I designed, deployed and operated a 28-agent AI "web agency" (research, design, development, security, deployment, legal) on an Oracle Cloud ARM server, with GitOps-versioned agent configurations, file-based inter-agent messaging, a deterministic news-monitoring pipeline with tests, and token-usage auditing. I then measured its real behaviour and used those findings to build a simpler [v2](https://github.com/Mohasni/agence-ia-v2).
 
 ---
 
@@ -15,7 +15,7 @@
 | **Infrastructure** | Oracle Cloud (ARM, 4 cœurs, 24 Go), Ubuntu 24.04, n8n, PostgreSQL |
 | **Agents** | Framework open source [Hermes Agent](https://github.com/NousResearch/hermes-agent) (Nous Research), modèles DeepSeek, OpenRouter et MiniMax |
 | **Ingénierie** | Configuration versionnée en GitOps, pipeline de veille déterministe testé, audit et surveillance de la consommation |
-| **Statut** | Mis en pause volontairement après analyse ; version 2 en conception ([docs/v2-architecture.md](docs/v2-architecture.md)) |
+| **Statut** | Arrêtée volontairement après analyse, remplacée par la [version 2](https://github.com/Mohasni/agence-ia-v2) |
 
 ## Pourquoi ce projet
 
@@ -96,7 +96,7 @@ Leçons principales (détaillées dans [docs/lecons-apprises.md](docs/lecons-app
 
 ## La suite : version 2
 
-De 28 agents à 3, chacun justifié par un besoin réel : un regard indépendant, des droits différents ou un rythme différent. Le reste devient des **skills** (des fiches de savoir-faire chargées à la demande). Une interface web en Spring Boot et React affichera les projets, la consommation et les validations humaines. Voir [docs/v2-architecture.md](docs/v2-architecture.md).
+La version 2 existe : **[agence-ia-v2](https://github.com/Mohasni/agence-ia-v2)**. Elle va plus loin que le plan prévu ici : un seul agent principal avec des **skills** (des fiches de savoir-faire chargées à la demande) et un relecteur indépendant. Le premier plan, à 3 agents, reste lisible dans [docs/v2-architecture.md](docs/v2-architecture.md).
 
 ## Lancer le code
 

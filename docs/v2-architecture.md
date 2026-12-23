@@ -1,6 +1,6 @@
 # Version 2 : de 28 agents à 3
 
-> En conception. Ce document décrit la direction, pas un système terminé.
+> Premier plan, gardé pour l'historique. La version construite est plus simple : un agent principal et un relecteur. Voir [agence-ia-v2](https://github.com/Mohasni/agence-ia-v2). Le prospecteur et l'interface web n'ont pas été réalisés.
 
 ## Principe
 
